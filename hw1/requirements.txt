@@ -1,0 +1,9 @@
+streamlit
+altair
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+joblib
+fg-data-profiling
